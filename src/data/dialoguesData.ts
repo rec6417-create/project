@@ -1,0 +1,76 @@
+import { Dialogue } from "@/types/learning";
+
+export const dialogues: Dialogue[] = [
+  {
+    title: "At the Restaurant",
+    titleGeo: "რესტორანში",
+    scenario: "Ordering food at a restaurant",
+    lines: [
+      { speaker: "Waiter", en: "Good evening! Welcome to our restaurant.", geo: "საღამო მშვიდობისა! მოგესალმებით ჩვენს რესტორანში." },
+      { speaker: "Customer", en: "Good evening. A table for two, please.", geo: "საღამო მშვიდობისა. გთხოვთ მაგიდა ორისთვის." },
+      { speaker: "Waiter", en: "Of course. Follow me, please.", geo: "რა თქმა უნდა. გამომყევით, გთხოვთ." },
+      { speaker: "Waiter", en: "Here is your table. Can I bring you some water?", geo: "აი თქვენი მაგიდა. შემიძლია მოგართმოთ წყალი?" },
+      { speaker: "Customer", en: "Yes, please. And can we see the menu?", geo: "დიახ, გთხოვთ. და შეგვიძლია მენიუს ნახვა?" },
+      { speaker: "Waiter", en: "Certainly. I'll be right back.", geo: "დარწმუნებით. მაშინვე დავბრუნდები." },
+    ],
+  },
+  {
+    title: "Shopping for Clothes",
+    titleGeo: "ტანსაცმლის ყიდვა",
+    scenario: "Buying clothes at a store",
+    lines: [
+      { speaker: "Salesperson", en: "Hello! Can I help you?", geo: "გამარჯობა! შემიძლია დაგეხმაროთ?" },
+      { speaker: "Customer", en: "Hi! I'm looking for a jacket.", geo: "გამარჯობა! ვეძებ ქურთუკს." },
+      { speaker: "Salesperson", en: "What size do you need?", geo: "რა ზომა გჭირდებათ?" },
+      { speaker: "Customer", en: "Size medium. Do you have any in blue?", geo: "ზომა მედიუმი. გაქვთ ლურჯი?" },
+      { speaker: "Salesperson", en: "Yes, we have several. Let me show you.", geo: "დიახ, გვაქვს რამდენიმე. მაჩვენებთ." },
+      { speaker: "Customer", en: "Great! Can I try this one?", geo: "მაგარია! შემიძლია ეს გამოვცადო?" },
+      { speaker: "Salesperson", en: "Of course. The fitting room is over there.", geo: "რა თქმა უნდა. გასახდელი იქ არის." },
+    ],
+  },
+  {
+    title: "Asking for Directions",
+    titleGeo: "გზის კითხვა",
+    scenario: "Getting directions to a location",
+    lines: [
+      { speaker: "Tourist", en: "Excuse me, can you help me?", geo: "უკაცრავად, შეგიძლიათ დამეხმაროთ?" },
+      { speaker: "Local", en: "Of course! What do you need?", geo: "რა თქმა უნდა! რა გჭირდებათ?" },
+      { speaker: "Tourist", en: "How do I get to the subway station?", geo: "როგორ მივიდე მეტროს სადგურამდე?" },
+      { speaker: "Local", en: "Go straight for two blocks, then turn left.", geo: "წადი პირდაპირ ორი ბლოკი, შემდეგ შეუხვიე მარცხნივ." },
+      { speaker: "Tourist", en: "Is it far from here?", geo: "შორსაა აქედან?" },
+      { speaker: "Local", en: "No, it's about 5 minutes walk.", geo: "არა, დაახლოებით 5 წუთის სავალია." },
+      { speaker: "Tourist", en: "Thank you very much!", geo: "ძალიან დიდი მადლობა!" },
+      { speaker: "Local", en: "You're welcome!", geo: "არაფრის!" },
+    ],
+  },
+  {
+    title: "At the Doctor's Office",
+    titleGeo: "ექიმთან",
+    scenario: "Visiting a doctor",
+    lines: [
+      { speaker: "Doctor", en: "Good morning. How can I help you today?", geo: "დილა მშვიდობისა. როგორ შემიძლია დაგეხმაროთ დღეს?" },
+      { speaker: "Patient", en: "Good morning. I have a headache.", geo: "დილა მშვიდობისა. მე თავი მტკივა." },
+      { speaker: "Doctor", en: "How long have you had this headache?", geo: "რა დროს გტკივა თავი?" },
+      { speaker: "Patient", en: "For about three days.", geo: "დაახლოებით სამი დღე." },
+      { speaker: "Doctor", en: "Do you have any other symptoms?", geo: "გაქვთ სხვა სიმპტომები?" },
+      { speaker: "Patient", en: "Yes, I also feel tired all the time.", geo: "დიახ, ასევე მუდმივად დაღლილი ვგრძნობ თავს." },
+      { speaker: "Doctor", en: "I see. Let me examine you.", geo: "მესმის. მოდი გამოგკვლიო." },
+    ],
+  },
+  {
+    title: "Making Friends",
+    titleGeo: "მეგობრების შეძენა",
+    scenario: "Meeting someone new",
+    lines: [
+      { speaker: "Person A", en: "Hi! My name is Anna. What's yours?", geo: "გამარჯობა! მე მქვია ანა. შენ როგორ გქვია?" },
+      { speaker: "Person B", en: "Hello Anna! I'm David. Nice to meet you!", geo: "გამარჯობა ანა! მე დავით მქვია. სასიამოვნოა გაცნობა!" },
+      { speaker: "Person A", en: "Where are you from?", geo: "საიდან ხარ?" },
+      { speaker: "Person B", en: "I'm from Tbilisi. And you?", geo: "მე თბილისიდან ვარ. შენ?" },
+      { speaker: "Person A", en: "I'm from Batumi. Do you study or work?", geo: "მე ბათუმიდან ვარ. ის სწავლობ თუ მუშაობ?" },
+      { speaker: "Person B", en: "I study at the university. I'm learning English.", geo: "მე ვსწავლობ უნივერსიტეტში. ინგლისურს ვსწავლობ." },
+      { speaker: "Person A", en: "That's great! Me too!", geo: "მაგარია! მეც!" },
+      { speaker: "Person B", en: "Maybe we can study together sometimes?", geo: "იქნებ ზოგჯერ ერთად ვისწავლოთ?" },
+      { speaker: "Person A", en: "Good idea! Let's exchange phone numbers.", geo: "კარგი იდეაა! მოდი გავცვალოთ ტელეფონის ნომრები." },
+    ],
+  },
+];
